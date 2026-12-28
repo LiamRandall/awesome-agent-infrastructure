@@ -1650,3 +1650,17 @@
     - {language: TypeScript}
   b2_integration: ""
   last_verified: 2026-11-24
+
+- name: CNCF wasmCloud
+  url: https://wasmcloud.com
+  docs_url: https://wasmcloud.com/docs
+  description: CNCF Incubating multi-tenant sandbox that runs tools, MCP servers, and services as WebAssembly components on Wasmtime. Each component reaches only the host interfaces it is granted. Runs locally or on Kubernetes through an operator.
+  category: execution-sandboxes
+  github: wasmCloud/wasmCloud
+  license: Apache-2.0
+  sdks:
+    - {language: Rust}
+    - {language: Go}
+    - {language: TypeScript}
+  b2_integration: ""
+  last_verified: 2026-12-28
